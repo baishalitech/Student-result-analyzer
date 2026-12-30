@@ -1,0 +1,6 @@
+student_id,name,semester,subject,credits,grade_point
+101,Rahul,1,Math,4,9
+101,Rahul,1,Python,3,8
+101,Rahul,2,DBMS,4,9
+102,Amit,1,Math,4,7
+102,Amit,1,Python,3,8
